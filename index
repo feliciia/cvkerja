@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Felicia Monica</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    .cv-container {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      max-width: 1000px;
+      margin: 30px auto;
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Left Column */
+    .left-column {
+      background: #223;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: #ccc;
+      margin: 0 auto 20px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .left-column h1 {
+      margin: 0;
+      font-size: 1.8em;
+    }
+
+    .left-column h3 {
+      margin: 5px 0 20px;
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    .left-section {
+      text-align: left;
+      margin-top: 30px;
+    }
+
+    .left-section h2 {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #ffd700;
+    }
+
+    .left-section p {
+      margin: 6px 0;
+      font-size: 0.95em;
+    }
+
+    /* Right Column */
+    .right-column {
+      padding: 40px 30px;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .section h2 {
+      font-size: 1.4em;
+      color: #223;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+    }
+
+    .section ul {
+      padding-left: 20px;
+    }
+
+    .section ul li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <!-- Left Column -->
+    <div class="left-column">
+      <div class="profile-pic" style="background-image: url('https://i.ibb.co/5GzXkwq/avatar.png');"></div>
+      <h1>Felicia Monica</h1>
+      <h3>Lulusan Baru</h3>
+      
+      <div class="left-section">
+        <h2>Kontak</h2>
+        <p>📱 082282287272</p>
+        <p>📧 felicia@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- Right Column -->
+    <div class="right-column">
+      <div class="section">
+        <h2>Data Pribadi</h2>
+        <p><strong>Tempat, Tanggal Lahir:</strong> Palembang, 01 Mei 2008</p>
+        <p><strong>Alamat:</strong> Palembang</p>
+        <p><strong>Email:</strong> felicia@gmail.com</p>
+      </div>
+
+      <div class="section">
+        <h2>Pendidikan</h2>
+        <ul>
+          <li>Ignatius Global School</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Project</h2>
+        <ul>
+          <li>Membuat Web Sekolah</li>
+          <li>Membuat Landing Page Smart Garden</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
